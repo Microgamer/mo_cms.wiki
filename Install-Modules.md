@@ -1,0 +1,1 @@
+If you want to install a module you have to copy the _modulename_.json and the _modulename_.php to the modules folder in your installation.
